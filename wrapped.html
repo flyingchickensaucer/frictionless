@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>AO3 Wrapped</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="wrapped-body">
+
+  <div id="app" hidden>
+    <div id="progress" aria-hidden="true"></div>
+
+    <div id="slides"></div>
+
+    <!-- invisible tap zones for previous / next -->
+    <button id="prevZone" class="nav-zone nav-prev" aria-label="Previous"></button>
+    <button id="nextZone" class="nav-zone nav-next" aria-label="Next"></button>
+
+    <div id="controls">
+      <button id="shareBtn" class="pill" hidden>Share my Wrapped</button>
+    </div>
+  </div>
+
+  <div id="empty" class="empty-state" hidden>
+    <h1>No reading recorded yet</h1>
+    <p>Read a few fics on AO3 with the extension installed, then come back.</p>
+    <p class="muted">Or open the popup and use <strong>Import data</strong> to load a saved file.</p>
+    <label class="pill file-pill">
+      Import a data file
+      <input type="file" id="importInput" accept="application/json,.json" hidden>
+    </label>
+    <button id="demoBtn" class="pill ghost">See a demo Wrapped</button>
+  </div>
+
+  <div id="loading" class="empty-state">
+    <p class="muted">Loading your year…</p>
+  </div>
+
+  <canvas id="cardCanvas" width="1080" height="1920" hidden></canvas>
+
+  <script src="stats.js"></script>
+  <script src="wrapped.js"></script>
+</body>
+</html>

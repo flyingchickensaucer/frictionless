@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AO3 Wrapped</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="popup-body">
+
+  <div class="brand"><span class="dot"></span> AO3 Wrapped</div>
+  <p class="tagline">Reading you record just by browsing AO3. All data stays on this device.</p>
+
+  <div class="stat-grid">
+    <div class="stat-card"><div class="n" id="worksCount">0</div><div class="k">Fics tracked</div></div>
+    <div class="stat-card"><div class="n" id="wordsCount">0</div><div class="k">Words read</div></div>
+  </div>
+
+  <div class="actions">
+    <button class="pill" id="openBtn">Open my Wrapped</button>
+    <div class="row">
+      <button class="pill ghost" id="exportBtn">Export data</button>
+      <label class="pill ghost" for="importInput">Import data</label>
+      <input type="file" id="importInput" accept="application/json,.json" hidden>
+    </div>
+    <button class="pill ghost" id="clearBtn">Clear all data</button>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <p class="footer">
+    Tracking approach inspired by tr1l0byte/ao3wrapped.<br>
+    Nothing is uploaded anywhere.
+  </p>
+
+  <script src="popup.js"></script>
+</body>
+</html>
